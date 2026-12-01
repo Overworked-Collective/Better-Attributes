@@ -1,8 +1,8 @@
 using UnityEditor;
 using UnityEngine;
 
-[CustomPropertyDrawer(typeof(ReadOnlyAttribute))]
-public class ReadOnlyAttributeDrawer : PropertyDrawer
+[CustomPropertyDrawer(typeof(InspectorReadOnlyAttribute))]
+public class InspectorReadOnlyAttributeDrawer : PropertyDrawer
 {
     public override float GetPropertyHeight(SerializedProperty property, GUIContent label)
     {
